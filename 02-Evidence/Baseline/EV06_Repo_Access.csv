@@ -1,0 +1,8 @@
+repo,account_id,role,approved_role,approval_id
+client-alpha,U011,write,write,GH-11
+client-alpha,U012,read,read,GH-12
+client-alpha,U008,write,none,
+client-alpha,U051,read,none,
+build-tools,U036,admin,admin,GH-36
+build-tools,U037,admin,write,GH-37
+build-tools,U040,write,write,GH-40

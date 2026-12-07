@@ -1,0 +1,7 @@
+account_id,test_date,policy_applied,mfa_challenge,result
+U001,2026-12-14,CA-ADMIN,Yes,Pass
+U002,2026-12-14,CA-ADMIN,Yes,Pass
+U003,2026-12-14,CA-ADMIN,Yes,Pass
+U036,2026-12-14,CA-ADMIN,Yes,Pass
+U037,2026-12-14,CA-ADMIN,Yes,Pass
+U038,2026-12-14,CA-ADMIN,Yes,Pass

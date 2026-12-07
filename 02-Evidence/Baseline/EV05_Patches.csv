@@ -1,0 +1,9 @@
+system_id,asset,severity,available_date,installed_date,exception_id,network_restricted,notes
+S01,Build legacy,Critical,2026-11-01,,,Yes,Release freeze; allowlisted build subnet; no independent validation
+S02,GitHub runner,High,2026-10-15,,,Yes,Maintenance pending
+S03,Azure app,Critical,2026-11-10,2026-11-18,,Yes,
+S04,Azure DB,High,2026-11-01,2026-11-20,,Yes,
+L003,Laptop,Critical,2026-11-12,,,No,Remote employee
+L005,Laptop,High,2026-11-20,,,No,Within window
+L010,Laptop,Critical,2026-11-18,2026-11-25,,No,
+L014,Laptop,High,2026-10-01,2026-11-15,,No,Installed late; historical breach

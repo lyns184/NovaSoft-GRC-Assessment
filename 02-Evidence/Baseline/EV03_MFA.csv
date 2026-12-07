@@ -1,0 +1,7 @@
+account_id,enrolled,enforced,policy_id,export_date
+U001,Yes,Yes,CA-ADMIN,2026-11-30
+U002,Yes,Yes,CA-ADMIN,2026-11-30
+U003,No,No,EXCLUDED,2026-11-30
+U036,Yes,Yes,CA-ADMIN,2026-11-30
+U037,Yes,No,EXCLUDED,2026-11-30
+U038,Yes,Yes,CA-ADMIN,2026-11-30

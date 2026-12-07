@@ -1,0 +1,4 @@
+system_id,snapshot_date,last_successful_backup,last_job_status,failure_remediated,last_restore_test,restore_result
+S01,2026-11-30,2026-11-30,Success,N/A,2026-07-20,Pass
+S03,2026-11-30,2026-11-30,Success,N/A,2026-10-01,Pass
+S04,2026-11-30,2026-11-28,Failed,No,2026-10-05,Pass

@@ -1,0 +1,4 @@
+policy_id,owner,approval_date,last_review,status
+POL-01,IT Manager,,2026-09-01,Draft
+POL-02,IT Manager,2025-07-01,2025-07-01,Approved
+POL-03,DevOps Lead,2026-04-01,2026-04-01,Approved

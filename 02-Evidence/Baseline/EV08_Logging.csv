@@ -1,0 +1,4 @@
+system_id,logging_enabled,central_collection,configured_retention_days,oldest_retrievable_log_date,notes
+S01,Yes,No,30,,Local logs only
+S03,Yes,Yes,90,2026-09-01,
+S04,Yes,Yes,90,,Retention sample not supplied
